@@ -1,0 +1,4 @@
+aiogram==3.24.0
+aiosqlite==0.22.1
+cryptography==46.0.5
+tzdata==2025.3
